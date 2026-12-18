@@ -1,13 +1,13 @@
-# YOLOv8 vs YOLO11 — Deteksi 17 Makanan Indonesia + Estimasi Gizi
+# YOLOv8s vs YOLOv11s — Deteksi 17 Makanan Indonesia + Estimasi Gizi
 
-Perbandingan **YOLOv8s** dan **YOLO11s** untuk mendeteksi 17 jenis makanan Indonesia, lalu menampilkan estimasi gizinya (kalori, protein, lemak, karbohidrat) dari database gizi.
+Perbandingan **YOLOv8s** dan **YOLOv11s** untuk mendeteksi 17 jenis makanan Indonesia, lalu menampilkan estimasi gizinya (kalori, protein, lemak, karbohidrat) dari database gizi.
 
 ## Hasil (validation set, 674 gambar)
 
 | Model | Precision | Recall | mAP50 | mAP50-95 |
 |---|---|---|---|---|
 | **YOLOv8s** | 0.892 | 0.847 | **0.913** | **0.703** |
-| YOLO11s | 0.879 | 0.838 | 0.896 | 0.679 |
+| YOLOv11s | 0.879 | 0.838 | 0.896 | 0.679 |
 
 Nilai diambil dari epoch terbaik (`results/*/results.csv`). Training: 100 epoch, imgsz 640, batch 16.
 Kurva, confusion matrix, dan metrik lain ada di folder [`results/`](results/).
@@ -20,11 +20,11 @@ nasi putih · nasi goreng · mie goreng · mie ayam · rendang · sate ayam · b
 
 ```
 17kelasFINAL.ipynb      notebook utama (dataset, training, evaluasi, retrieval gizi)
-weights/                model hasil training (best & last, YOLOv8s dan YOLO11s)
+weights/                model hasil training (best & last, YOLOv8s dan YOLOv11s)
 CSV/
   database_gizi_17kelas.csv   gizi per 100 g untuk 17 kelas (TKPI Kemenkes, nilaigizi.com, fatsecret)
   database_gizi.csv           database gizi lengkap (1.346 makanan)
-results/yolov8s, yolo11s/     kurva training, PR/F1, confusion matrix
+results/yolov8s, yolov11s/     kurva training, PR/F1, confusion matrix
 ```
 
 ## Dataset
@@ -37,7 +37,7 @@ results/yolov8s, yolo11s/     kurva training, PR/F1, confusion matrix
 | valid | 674 |
 | test | 691 |
 
-Unduh zip-nya dari halaman **[Releases](https://github.com/Baskara19/yolo8-vs-yolo11/releases)**, ekstrak ke folder repo, lalu ubah `path:` di `data.yaml` sesuai lokasi folder di komputermu.
+Unduh zip-nya dari halaman **[Releases](https://github.com/Baskara19/indonesian-food-nutrition-yolov8s-vs-yolov11s/releases)**, ekstrak ke folder repo, lalu ubah `path:` di `data.yaml` sesuai lokasi folder di komputermu.
 
 ## Cara Pakai
 
