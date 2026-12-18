@@ -1,6 +1,6 @@
 # YOLOv8s vs YOLOv11s — Deteksi 17 Makanan Indonesia + Estimasi Gizi
 
-Perbandingan **YOLOv8s** dan **YOLOv11s** untuk mendeteksi 17 jenis makanan Indonesia, lalu menampilkan estimasi gizinya (kalori, protein, lemak, karbohidrat) dari database gizi.
+Perbandingan **YOLOv8s** dan **YOLOv11s** untuk mendeteksi 17 jenis makanan Indonesia, lalu menampilkan retieval gizinya (kalori, protein, lemak, karbohidrat) dari database gizi.
 
 ## Hasil (validation set, 674 gambar)
 
